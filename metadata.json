@@ -1,0 +1,6 @@
+{
+  "name": "Antecipa.io",
+  "description": "O futuro das suas vendas com 30 dias de antecedência. Inteligência preditiva de negócios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
